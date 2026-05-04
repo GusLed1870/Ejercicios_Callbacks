@@ -1,0 +1,21 @@
+{
+  "name": "ejercicios_callbacks",
+  "version": "1.0.0",
+  "description": "Guia de Ejercicios de la Unidad 2",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GusLed1870/Ejercicios_Callbacks.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/GusLed1870/Ejercicios_Callbacks/issues"
+  },
+  "homepage": "https://github.com/GusLed1870/Ejercicios_Callbacks#readme"
+}
